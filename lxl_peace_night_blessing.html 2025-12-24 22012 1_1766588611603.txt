@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>平安夜祝福</title>
+    <style>
+        body {
+            background-color: #f0f8ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            font-family: 'Arial', sans-serif;
+            color: #ff6347;
+        }
+
+        .container {
+            text-align: center;
+            animation: scroll 5s infinite;
+        }
+
+        .message {
+            font-size: 36px;
+            font-weight: bold;
+            line-height: 1.5;
+            padding: 10px;
+            animation: zoom 2s infinite;
+        }
+
+        @keyframes scroll {
+            0% {
+                transform: translateY(100%);
+            }
+            100% {
+                transform: translateY(-100%);
+            }
+        }
+
+        @keyframes zoom {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="message">🎄 平安夜快乐！愿你的生活充满温暖与幸福！ 🎄</div>
+        <div class="message">🎁 愿你和你的家人，平安健康，幸福美满！ 🎁</div>
+        <div class="message">✨ 祝愿所有的梦想成真，心想事成！ ✨</div>
+        <div class="message">🌟 平安夜，星光闪烁，愿你笑容常在！ 🌟</div>
+    </div>
+</body>
+</html>
